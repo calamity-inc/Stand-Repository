@@ -82,6 +82,7 @@ $packages = [
 		],
 	],
 	"lua/natives-1676318796" => [
+		"type" => "library",
 		"priority" => 7,
 		"version" => "r2",
 		"files" => [
@@ -90,6 +91,7 @@ $packages = [
 		],
 	],
 	"lua/natives-1676318796-uno" => [
+		"type" => "library",
 		"priority" => 7,
 		"version" => "r2",
 		"files" => [
@@ -98,6 +100,7 @@ $packages = [
 		],
 	],
 	"lua/natives-1672190175" => [
+		"type" => "library",
 		"priority" => 6,
 		"version" => "r2",
 		"files" => [
@@ -106,6 +109,7 @@ $packages = [
 		],
 	],
 	"lua/natives-1672190175-uno" => [
+		"type" => "library",
 		"priority" => 6,
 		"version" => "r2",
 		"files" => [
@@ -114,6 +118,7 @@ $packages = [
 		],
 	],
 	"lua/natives-1663599433" => [
+		"type" => "library",
 		"priority" => 5,
 		"version" => "r2",
 		"files" => [
@@ -122,6 +127,7 @@ $packages = [
 		],
 	],
 	"lua/natives-1663599433-uno" => [
+		"type" => "library",
 		"priority" => 5,
 		"version" => "r2",
 		"files" => [
@@ -130,6 +136,7 @@ $packages = [
 		],
 	],
 	"lua/natives-1660775568" => [
+		"type" => "library",
 		"priority" => 4,
 		"version" => "r2",
 		"files" => [
@@ -138,6 +145,7 @@ $packages = [
 		],
 	],
 	"lua/natives-1660775568-uno" => [
+		"type" => "library",
 		"priority" => 4,
 		"version" => "r2",
 		"files" => [
@@ -146,6 +154,7 @@ $packages = [
 		],
 	],
 	"lua/natives-1651208000" => [
+		"type" => "library",
 		"priority" => 3,
 		"version" => "r2",
 		"files" => [
@@ -154,6 +163,7 @@ $packages = [
 		],
 	],
 	"lua/natives-1640181023" => [
+		"type" => "library",
 		"priority" => 2,
 		"version" => "r2",
 		"files" => [
@@ -162,6 +172,7 @@ $packages = [
 		],
 	],
 	"lua/natives-1627063482" => [
+		"type" => "library",
 		"priority" => 1,
 		"version" => "r2",
 		"files" => [
