@@ -404,10 +404,10 @@ $packages = [
 	],
 	"lua/JSlangLib" => [
 		"type" => "library",
-		"version" => "5a800e2",
+		"version" => "6598127",
 		"author" => "jerry123",
 		"files" => [
-			"lib/JSlangLib.lua" => "raw.githubusercontent.com/calamity-inc/JerryScript/5a800e203443797052132b3338ffd5683ac58ce9/lib/JSlangLib.lua",
+			"lib/JSlangLib.lua" => "raw.githubusercontent.com/calamity-inc/JerryScript/65981273cfdefa3e0a2b6f0d294c8d8fcd3b5cfa/lib/JSlangLib.lua",
 		],
 	],
 	"lua/JSkeyLib" => [
