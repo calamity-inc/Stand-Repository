@@ -639,7 +639,7 @@ $packages = [
 	"lua/NovaScript" => [
 		"priority" => PRIORITY_BLOATWARE,
 		"author" => "Nova",
-		"version" => "1.2.2-d8a2d9d",
+		"version" => "1.2.2-2b19f31",
 		"depends" => [
 			"lua/ScaleformLib",
 		],
@@ -649,7 +649,7 @@ $packages = [
 			"lib/NovaScript/Modules/online.pluto" => "raw.githubusercontent.com/calamity-inc/NovaScript/d8a2d9df5e1d62934db319ce03471057fefabe0f/lib/NovaScript/Modules/online.pluto",
 			"lib/NovaScript/Modules/vehicle.pluto" => "raw.githubusercontent.com/calamity-inc/NovaScript/d8a2d9df5e1d62934db319ce03471057fefabe0f/lib/NovaScript/Modules/vehicle.pluto",
 			"lib/NovaScript/Modules/weapon.pluto" => "raw.githubusercontent.com/calamity-inc/NovaScript/d8a2d9df5e1d62934db319ce03471057fefabe0f/lib/NovaScript/Modules/weapon.pluto",
-			"lib/NovaScript/Modules/world.pluto" => "raw.githubusercontent.com/calamity-inc/NovaScript/d8a2d9df5e1d62934db319ce03471057fefabe0f/lib/NovaScript/Modules/world.pluto",
+			"lib/NovaScript/Modules/world.pluto" => "raw.githubusercontent.com/calamity-inc/NovaScript/2b19f3153847d07bef66ae783727ea56fcdfd7d4/lib/NovaScript/Modules/world.pluto",
 			"lib/NovaScript/Modules/bodyguards.pluto" => "raw.githubusercontent.com/calamity-inc/NovaScript/d8a2d9df5e1d62934db319ce03471057fefabe0f/lib/NovaScript/Modules/bodyguards.pluto",
 			"lib/NovaScript/Modules/player_menu.pluto" => "raw.githubusercontent.com/calamity-inc/NovaScript/d8a2d9df5e1d62934db319ce03471057fefabe0f/lib/NovaScript/Modules/player_menu.pluto",
 			"lib/NovaScript/functions.pluto" => "raw.githubusercontent.com/calamity-inc/NovaScript/d8a2d9df5e1d62934db319ce03471057fefabe0f/lib/NovaScript/functions.pluto",
