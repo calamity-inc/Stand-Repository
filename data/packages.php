@@ -156,9 +156,9 @@ $packages = [
 	"lua/natives-1651208000" => [
 		"type" => "library",
 		"priority" => 3,
-		"version" => "r2",
+		"version" => "r3",
 		"files" => [
-			"lib/natives-1651208000.lua" => "stand.sh/dl/lua/lib/natives-1651208000.gg.lua",
+			"lib/natives-1651208000.lua" => "stand.sh/dl/lua/lib/natives-1651208000.55.lua",
 			"lib/natives-1651208000.source.lua" => "stand.sh/dl/lua/lib/natives-1651208000.lua",
 		],
 	],
